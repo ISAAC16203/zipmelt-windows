@@ -8,6 +8,8 @@ ZipMelt deletes the archive **while** it extracts, so you only need room for the
 
 **[⬇ Download ZipMelt-Windows-x64.zip](https://github.com/ISAAC16203/zipmelt-windows/releases/latest/download/ZipMelt-Windows-x64.zip)** · Windows 10 and 11, 64-bit · free · nothing to install
 
+[![Support ZipMelt on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20ZipMelt-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/isaac5353)
+
 <img src="docs/window.png" alt="ZipMelt for Windows: drives on the left, files in the middle, and on the right the space an archive needs to melt" width="860">
 
 </div>
@@ -52,6 +54,10 @@ Looking for the phone app? **[ZipMelt for Android](https://github.com/ISAAC16203
 Before it starts, ZipMelt checks whether the extraction fits and tells you which mode fits. It always keeps 1 GB free on the drive.
 
 </details>
+
+## Support ZipMelt
+
+ZipMelt is free. If it saved you some space, you can buy me a coffee on **[Ko-fi](https://ko-fi.com/isaac5353)**. It helps me keep improving it.
 
 ## Credits
 
