@@ -34,6 +34,8 @@ Looking for the phone app? **[ZipMelt for Android](https://github.com/ISAAC16203
 - Right-click menu, Rename (F2), Delete to the Recycle Bin, and Explorer's keys: Enter, Backspace, Alt+arrows, F5, Ctrl+L, Ctrl+O.
 - Your PC won't go to sleep while ZipMelt is working.
 
+<img src="docs/cut_copy_paste.png" alt="Right-click menu in ZipMelt with Cut, Copy and Paste into this folder" width="640">
+
 ## Install
 
 1. Download **[ZipMelt-Windows-x64.zip](https://github.com/ISAAC16203/zipmelt-windows/releases/latest/download/ZipMelt-Windows-x64.zip)** and unzip it.
