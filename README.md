@@ -29,6 +29,7 @@ Looking for the phone app? **[ZipMelt for Android](https://github.com/ISAAC16203
 - **Melt** extracts and erases the archive as it goes. **Extract** keeps it.
 - **Double-click an archive** to look inside it like a folder, and extract only the files you pick.
 - **Drag and drop** archives in to open them, or files and folders to pack them into a new ZIP or 7z.
+- **Cut, copy and paste** files with the buttons at the top, the right-click menu, or Ctrl+X, Ctrl+C and Ctrl+V. It works to and from File Explorer too.
 - **Stop any time.** Press Stop, close ZipMelt or restart the PC, then open the archive again and choose **Continue melting**. **Restore** turns what is left back into a normal archive.
 - Right-click menu, Rename (F2), Delete to the Recycle Bin, and Explorer's keys: Enter, Backspace, Alt+arrows, F5, Ctrl+L, Ctrl+O.
 - Your PC won't go to sleep while ZipMelt is working.
